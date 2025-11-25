@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:weather_app/data/app_text.dart';
 import 'package:weather_app/data/app_text_style.dart';
-import 'package:weather_app/data/theme.dart';
 import 'package:weather_app/second_screen.dart';
 import 'package:weather_app/widgets/primary_button.dart';
+import 'data/theme.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -13,6 +13,8 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       body: SingleChildScrollView(
         child: Container(
+           // height: MediaQuery.of(context).size.height,
+          // width: MediaQuery.of(context).size.width,
           decoration: BoxDecoration(
             gradient: kPrimaryGradient
           ),

@@ -9,7 +9,7 @@ class AppTextstyle{
     fontWeight: FontWeight.w500,
   );
   static TextStyle textStyle12whiteW500 = GoogleFonts.inter(
-    fontSize: 14,
+    fontSize: 32,
     color: Colors.white,
     fontWeight: FontWeight.w500,
   );
@@ -78,7 +78,7 @@ class AppTextstyle{
      height: 29/16,
   );
    static TextStyle textStyle28whiteW600 = GoogleFonts.openSans(
-     fontSize: 28,
+     fontSize: 25,
      color: Color(0xffffffff),
      fontWeight: FontWeight.w600,
    );

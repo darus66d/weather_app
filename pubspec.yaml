@@ -34,6 +34,11 @@ dependencies:
 
   google_fonts: ^6.3.2
   flutter_svg: ^2.2.1
+  geolocator: ^14.0.2
+  http: ^1.6.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
 
 
   # The following adds the Cupertino Icons font to your application.
@@ -70,7 +75,7 @@ flutter:
      - assets/images/Moon_cloud_mid_rain.png
      - assets/images/sun_rain.png
      - assets/images/crosshairs.png
-     - assets/images/star 1.png
+     - assets/images/Star_2.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
