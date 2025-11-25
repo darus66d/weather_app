@@ -150,7 +150,7 @@ class SecondScreenHome extends StatelessWidget{
         children: [
           SingleChildScrollView(
             child: Container(
-              // height: MediaQuery.of(context).size.height,
+              height: MediaQuery.of(context).size.height,
               width: MediaQuery.of(context).size.width,
               decoration: BoxDecoration(
                 gradient: kPrimaryGradient,
@@ -176,7 +176,7 @@ class SecondScreenHome extends StatelessWidget{
                     style: AppTextstyle.textStyle24WhiteW400,
                     textAlign: TextAlign.center,
                   ),
-                  SizedBox(height: 150,),
+                  SizedBox(height: 115,),
                   Stack(
                     children: [
                       Container(

@@ -6,7 +6,6 @@ import 'package:weather_app/data/app_text_style.dart';
 import 'package:weather_app/data/theme.dart';
 import 'package:weather_app/widgets/seven_days_forecast.dart';
 import 'package:weather_app/widgets/seven_days_forecasts_hardcoded.dart';
-
 import 'data/app_text.dart';
 
 
